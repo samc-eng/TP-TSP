@@ -1,0 +1,13 @@
+INDEX VERSION 1.134+/home/sam/Cours/CSC3101/eclipse-workspace/.metadata/.plugins/org.eclipse.jdt.core
+1269314645.index
+3606566773.index
+1971204233.index
+1865797976.index
+1506130806.index
+2354748395.index
+2177222896.index
+2074721112.index
+3234654924.index
+2567467902.index
+3591316917.index
+2916733966.index

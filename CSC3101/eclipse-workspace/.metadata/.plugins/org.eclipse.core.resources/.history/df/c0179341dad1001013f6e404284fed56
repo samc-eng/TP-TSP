@@ -1,0 +1,15 @@
+package tsp.gps;
+
+public class CityId {
+	private String name;
+	
+	public CityId(String name) {
+		this.name=name;
+	}
+	
+	
+	@Override
+	public String toString() {
+		return "City : " + this.name;
+	}
+}

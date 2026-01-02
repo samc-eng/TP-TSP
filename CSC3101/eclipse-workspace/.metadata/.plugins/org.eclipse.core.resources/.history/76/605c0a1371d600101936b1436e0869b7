@@ -1,0 +1,9 @@
+package tsp.webserver;
+
+public class Main {
+
+	public static void main(String[] args) {
+		Recommandations res = new Recommandations();
+	}
+
+}

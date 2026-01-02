@@ -1,0 +1,18 @@
+package tsp.gps;
+
+import tsp.hashmap.ListMap;
+
+public class Main {
+
+	public static void main(String[] args) {
+		CityId evry1 = new CityId("Evry");
+		CityId evry2 = new CityId("Evry");
+		Location test = new Location(50, 60);
+		
+		ListMap map = new ListMap(evry1,test);
+				
+		System.out.println(map.toString());
+
+	}
+
+}

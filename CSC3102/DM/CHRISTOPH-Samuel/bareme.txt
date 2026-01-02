@@ -1,0 +1,28 @@
+
+1. Readme		1	implémenté
+
+
+2. Squelette		7
+	b. test nombre arguments		2	If [ -lt ], $#, test, exit
+	c. normalisation op		1	if elif
+	d. shift stockage args		0,5	Shift, $@
+	e. vérification arguments entiers		1,5		for in, if [ -z ]
+	f. vérification arguments positifs			0,5	implémenté
+	g. dispatch sous-scripts	1,5	case, ./xxx.sh $i
+
+
+3. Opérations			7	while, multiples $(expr), implémenté, fonctionnel
+	a. len.sh			1,5		'expr len' toléré si le résultat est correct (042 => 2 chiffres)
+	b. mirror.sh		1,5		accoler deux variables
+	c. sum-digit.sh			0,5
+	d. decimal_to_binary.sh		1,5
+	e. binary_to_decimal.sh			2	Neutralisation opérateur ‘’*’'
+
+4. Interactivité			5
+	b. saisie opération			2,5	read
+	c. REPL		2	while true, demande nouvelle opération
+	d. quitter			0,5	implémenté
+
+Total: 20/20
+
+

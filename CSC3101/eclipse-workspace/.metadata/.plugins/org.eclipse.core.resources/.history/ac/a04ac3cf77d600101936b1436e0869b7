@@ -1,0 +1,20 @@
+package tsp.webserver;
+
+public class Main {
+
+	public static void main(String[] args) {
+		Film blacksheep=new Film("Black Sheep", 2008);
+		Film evildead=new Film("Evil Dead", 1981);
+		Film evildeadbis=new Film("Evil Dead", 2013);
+		
+		
+		System.out.println(blacksheep.toString());
+		
+		System.out.println(blacksheep.equals(blacksheep));
+		System.out.println(blacksheep.equals(evildead));
+		System.out.println(evildead.equals(evildeadbis));
+		System.out.println(blacksheep.equals("Black Sheep"));
+		
+	}
+
+}

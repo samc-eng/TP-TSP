@@ -1,0 +1,18 @@
+package tsp.webserver;
+
+public class Main {
+
+	public static void main(String[] args) throws FilmAlreadyExistsException{
+		FilmDB db = new FilmDB();
+
+		db.create("Evil Dead", 1981);
+		db.create("Evil Dead", 2013);
+		db.create("Fanfan la Tulipe", 1952);
+		db.create("Fanfan la Tulipe", 2003);
+		db.create("Mary a tout prix", 1998);
+		db.create("Black Sheep", 2008);
+		
+		System.out.println(db.toString());
+	}
+
+}

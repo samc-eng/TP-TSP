@@ -1,0 +1,22 @@
+package tsp.hashmap;
+
+public class ListMap<K , V> {
+	private ListMap<K,V> next;
+	private ListMap<K,V> prev;
+	private K key;
+	private V value;
+	
+	public ListMap(K key, V value) {
+		super();
+		this.next = this;
+		this.prev = this;
+		this.key = key;
+		this.value = value;
+	}
+
+	@Override
+	public String toString() {
+		return "ListMap [key=" + key + ", value=" + value + "]";
+	}
+
+}

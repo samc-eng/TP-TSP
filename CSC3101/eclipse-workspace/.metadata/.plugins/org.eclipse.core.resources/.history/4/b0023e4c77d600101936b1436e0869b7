@@ -1,0 +1,18 @@
+package tsp.webserver;
+
+import java.util.Map;
+import java.util.HashMap;
+
+public class FilmDB {
+	private Map<Film,Recommendations> tab;
+	
+	public FilmDB() {
+		this.tab=new HashMap<>();
+	}
+	
+	void create(String title, int year) {
+		Film film=new Film(title, year);
+		Recommendations rec=new Recommendations();
+		this.tab.put(film,rec);
+	}
+}

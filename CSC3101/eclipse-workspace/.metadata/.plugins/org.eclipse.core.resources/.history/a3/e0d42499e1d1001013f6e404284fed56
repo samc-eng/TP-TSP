@@ -1,0 +1,22 @@
+package tsp.gps;
+
+import tsp.hashmap.ListMap();
+import tsp.hashmap.append();
+
+public class Main {
+
+	public static void main(String[] args) {
+		CityId ville1 = new CityId("Paris");
+		Location loc1 = new Location(1,2);
+		CityId ville2 = new CityId("Bordeaux");
+		Location loc2 = new Location(3,4);
+		CityId ville3 = new CityId("Toulouse");
+		Location loc3 = new Location(5,6);
+		
+		ListMap root = new ListMap(ville1,loc1);
+		root.append(ville2, loc2);
+		root.append(ville3, loc3);
+			
+	}
+
+}

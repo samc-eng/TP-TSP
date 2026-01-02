@@ -1,0 +1,10 @@
+package tsp.hashmap;
+
+public class ListMap<K , V> {
+	private ListMap next;
+	private ListMap prev;
+	private K key;
+	private V value;
+	
+	
+}

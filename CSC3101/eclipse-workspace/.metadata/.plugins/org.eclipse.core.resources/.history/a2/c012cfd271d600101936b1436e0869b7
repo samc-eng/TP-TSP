@@ -1,0 +1,14 @@
+package tsp.webserver;
+
+public class Main {
+
+	public static void main(String[] args) {
+		Recommendations res = new Recommendations();
+		res.addRecommendation("Trop stylé ce film");
+		res.addRecommendation("Trop cool ce film");
+		res.addRecommendation("Trop nul ce film");
+		
+		System.out.println(res.toString());
+	}
+
+}

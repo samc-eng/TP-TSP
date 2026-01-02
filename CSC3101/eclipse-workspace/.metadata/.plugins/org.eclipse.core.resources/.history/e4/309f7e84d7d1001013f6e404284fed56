@@ -1,0 +1,15 @@
+package tsp.gps;
+
+public class Main {
+
+	public static void main(String[] args) {
+		CityId paris = new CityId("Paris");
+		Location test = new Location(50,60);
+		
+		System.out.println(paris.toString());
+		System.out.println(test.toString());
+		
+
+	}
+
+}
